@@ -41,3 +41,5 @@ Reduce manual financial research and help analysts conduct preliminary company a
 - Financial Statement Analysis
 - Preliminary Stock Screening
 - Investment Decision Support
+
+This repository currently contains an initial version of the project. Additional modules and documentation will be added in future updates.
